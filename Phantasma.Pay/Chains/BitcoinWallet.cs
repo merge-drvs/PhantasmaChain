@@ -29,7 +29,7 @@ namespace Phantasma.Pay.Chains
 
             var publicKey = pKey.EncodePoint(true);
 
-            var bytes = ByteArrayUtils.ConcatBytes(new byte[] { 0 }, publicKey.Sha256().RIPEMD160());
+            var bytes = ByteArrayUtils.ConcatBytes(new byte[] { 0 }, publicKey.SHA256().RIPEMD160());
 
             return bytes.Base58CheckEncode();
         }
