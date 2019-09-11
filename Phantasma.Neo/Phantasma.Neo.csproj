@@ -8,4 +8,12 @@
     <PackageReference Include="LunarLabs.Parser" Version="1.2.6" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Cryptography\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Phantasma.Cryptography\Phantasma.Cryptography.csproj" />
+  </ItemGroup>
+
 </Project>
