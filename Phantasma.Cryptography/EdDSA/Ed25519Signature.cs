@@ -25,6 +25,11 @@ namespace Phantasma.Cryptography.EdDSA
         {
             foreach (var address in addresses)
             {
+                if (!address.IsUser)
+                {
+                    continue;
+                }
+
                 if (Ed25519.Verify(this.Bytes, message, address.PublicKey))
                 {
                     return true;
