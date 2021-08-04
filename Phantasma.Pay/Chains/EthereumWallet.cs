@@ -14,7 +14,6 @@ namespace Phantasma.Pay.Chains
     {
         public const string EthereumPlatform = "ethereum";
         public const byte EthereumID = 2;
-
         public EthereumWallet(PhantasmaKeys keys) : base(keys)
         {
         }
